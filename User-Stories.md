@@ -64,4 +64,5 @@ ________________________________________________________________________________
 	* When on the `/notebooks` page by:
 		* Clicking the `...` menu icon in the right most column of a specific notebook
 		* Selecting `Delete notebook` from the dropdown menu
+                * Confirming that deleting a notebook will delete all associated notes and the action is irreversible
 	* So that I can remove notebooks that are no longer needed
