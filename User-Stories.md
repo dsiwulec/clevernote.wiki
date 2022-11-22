@@ -33,8 +33,6 @@
 		* Selecting `Move to Trash` from the dropdown menu
 	* So that I can remove notes that are no longer needed
 
-________________________________________________________________________________________
-
 ## Notebooks
 
 ### Create Notebooks
@@ -49,7 +47,7 @@ ________________________________________________________________________________
 * As a logged in user I want to be able to view a list of my created notebooks
 	* On the `/notebooks` page by: 
 		* Clicking the `Notebooks` button in the sidebar, which navigates me to `/notebooks`
-	* So that I can see all of my created notebooks in one place and select the one that I may need at any given time 
+	* So that I can see all of my created ntoebooks in one place and select the one that I may need at any given time 
 
 ### Update/Edit Notebooks
 * As a logged in user I want to be able to edit notebooks
@@ -64,5 +62,5 @@ ________________________________________________________________________________
 	* When on the `/notebooks` page by:
 		* Clicking the `...` menu icon in the right most column of a specific notebook
 		* Selecting `Delete notebook` from the dropdown menu
-                * Confirming that deleting a notebook will delete all associated notes and the action is irreversible
+		* Confirming that deleting a notebook will delete all associated notes and the action is irreversible
 	* So that I can remove notebooks that are no longer needed
