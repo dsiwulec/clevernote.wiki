@@ -2,7 +2,6 @@
 * Create new notes with a title and body
 	* Assign new notes to a notebook 
 * All user notes are displayed on the `/notes` page
-	* Recent notes are displayed on the home page
 * Update/edit the title and/or body of a note 
 * Delete notes that are no longer needed
 
@@ -13,6 +12,7 @@
 * Rename a notebook
 * Delete notebooks that are no longer needed 
 
+# Future Features
 ## Tags
 * Create new tags to more specifically categorize notes 
 	* Create sub-tags within existing tags
